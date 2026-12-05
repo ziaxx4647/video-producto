@@ -1,0 +1,15 @@
+{
+  "fotos": ["foto1.png", "foto2.png", "foto3.png"],
+  "etiqueta": "Lo más vendido",
+  "titulo": "Botella térmica que mantiene tu bebida fría 24 horas",
+  "beneficios": [
+    "Acero inoxidable, no se oxida",
+    "No gotea: llévala en la mochila",
+    "Ideal para el gym y la oficina"
+  ],
+  "precio": "Solo $19.99",
+  "llamada_accion": "Envío gratis · Link en la bio",
+  "segundos_por_escena": 2.5,
+  "color_acento": "#FF3B5C",
+  "salida": "video.mp4"
+}
